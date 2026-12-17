@@ -1,0 +1,86 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #36a1e8, #6655c9);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.container {
+    background: white;
+    width: 100%;
+    max-width: 400px;
+    padding: 30px 20px;
+    border-radius: 20px;
+    text-align: center;
+    box-shadow: 0 5px 20px #3335;
+}
+
+h1 {
+    color: #2465c7;
+    margin-bottom: 10px;
+}
+
+.search {
+    display: flex;
+    gap: 8px;
+    margin: 25px 0;
+}
+
+input {
+    width: 65%;
+    padding: 12px;
+    border: 1px solid #aaa;
+    border-radius: 8px;
+    font-size: 15px;
+}
+
+button {
+    padding: 12px;
+    background: #2465c7;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #174a96;
+}
+
+.weather-box {
+    background: #eaf5ff;
+    padding: 25px 10px;
+    border-radius: 15px;
+}
+
+.weather-box h2 {
+    color: #333;
+    margin-bottom: 15px;
+}
+
+.weather-box h1 {
+    font-size: 45px;
+    color: #2465c7;
+    margin: 15px;
+}
+
+.details {
+    margin-top: 25px;
+    line-height: 2.5;
+    color: #333;
+}
+
+#message {
+    color: red;
+    margin-bottom: 12px;
+}
